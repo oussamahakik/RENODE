@@ -1,0 +1,16 @@
+[INFO: Main      ] Starting Contiki-NG-develop/v5.2-225-ga30468737
+[INFO: Main      ] - Routing: nullrouting
+[INFO: Main      ] - Net: nullnet
+[INFO: Main      ] - MAC: CSMA
+[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+[INFO: Main      ] - 802.15.4 Default channel: 26
+[INFO: Main      ] Node ID: 1
+[INFO: Main      ] Link-layer address: 0000.0000.0000.0001
+[INFO: Zoul      ] Zolertia Firefly platform
+CONFIG : 5 durees, 10 mesures par duree
+DUREE 1 tic : etimer = 1 tics = 7812 us attendus, mesure moyenne 7812 us, min 7812 us, max 7812 us
+DUREE 10 ms : etimer = 1 tics = 7812 us attendus, mesure moyenne 7809 us, min 7781 us, max 7812 us
+DUREE 100 ms : etimer = 12 tics = 93750 us attendus, mesure moyenne 93750 us, min 93750 us, max 93750 us
+DUREE 1 s : etimer = 128 tics = 1000000 us attendus, mesure moyenne 999990 us, min 999969 us, max 1000000 us
+DUREE 5 s : etimer = 640 tics = 5000000 us attendus, mesure moyenne 4999960 us, min 4999938 us, max 4999969 us
+Fin du test
