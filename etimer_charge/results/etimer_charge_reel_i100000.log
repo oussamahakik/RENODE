@@ -9,68 +9,6 @@
 [INFO: Zoul      ] Zolertia Firefly platform
 CONFIG : LED toutes les 500 ms, 50 mesures, bloc de calcul de 100000 tours
 Intervalles mesures (attendu : 500000 us)
-Intervalle 1 : 16619 ticks rtimer = 507171 us
-Intervalle 2 : 16620 ticks rtimer = 507202 us
-Intervalle 3 : 16620 ticks rtimer = 507202 us
-Intervalle 4 : 16619 ticks rtimer = 507171 us
-Intervalle 5 : 16620 ticks rtimer = 507202 us
-Intervalle 6 : 14773 ticks rtimer = 450836 us
-Intervalle 7 : 16620 ticks rtimer = 507202 us
-Intervalle 8 : 16620 ticks rtimer = 507202 us
-Intervalle 9 : 16620 ticks rtimer = 507202 us
-Intervalle 10 : 16619 ticks rtimer = 507171 us
-Intervalle 11 : 16620 ticks rtimer = 507202 us
-Intervalle 12 : 16619 ticks rtimer = 507171 us
-Intervalle 13 : 16620 ticks rtimer = 507202 us
-Intervalle 14 : 14774 ticks rtimer = 450866 us
-Intervalle 15 : 16619 ticks rtimer = 507171 us
-Intervalle 16 : 16620 ticks rtimer = 507202 us
-Intervalle 17 : 16620 ticks rtimer = 507202 us
-Intervalle 18 : 16657 ticks rtimer = 508331 us
-Intervalle 19 : 16620 ticks rtimer = 507202 us
-Intervalle 20 : 16619 ticks rtimer = 507171 us
-Intervalle 21 : 16620 ticks rtimer = 507202 us
-Intervalle 22 : 14773 ticks rtimer = 450836 us
-Intervalle 23 : 16620 ticks rtimer = 507202 us
-Intervalle 24 : 16620 ticks rtimer = 507202 us
-Intervalle 25 : 16619 ticks rtimer = 507171 us
-Intervalle 26 : 16620 ticks rtimer = 507202 us
-Intervalle 27 : 16620 ticks rtimer = 507202 us
-Intervalle 28 : 16619 ticks rtimer = 507171 us
-Intervalle 29 : 16620 ticks rtimer = 507202 us
-Intervalle 30 : 14773 ticks rtimer = 450836 us
-Intervalle 31 : 16620 ticks rtimer = 507202 us
-Intervalle 32 : 16620 ticks rtimer = 507202 us
-Intervalle 33 : 16619 ticks rtimer = 507171 us
-Intervalle 34 : 16620 ticks rtimer = 507202 us
-Intervalle 35 : 16620 ticks rtimer = 507202 us
-Intervalle 36 : 16619 ticks rtimer = 507171 us
-Intervalle 37 : 16620 ticks rtimer = 507202 us
-Intervalle 38 : 14811 ticks rtimer = 451995 us
-Intervalle 39 : 16620 ticks rtimer = 507202 us
-Intervalle 40 : 16619 ticks rtimer = 507171 us
-Intervalle 41 : 16620 ticks rtimer = 507202 us
-Intervalle 42 : 16620 ticks rtimer = 507202 us
-Intervalle 43 : 16619 ticks rtimer = 507171 us
-Intervalle 44 : 16620 ticks rtimer = 507202 us
-Intervalle 45 : 14773 ticks rtimer = 450836 us
-Intervalle 46 : 16620 ticks rtimer = 507202 us
-Intervalle 47 : 16620 ticks rtimer = 507202 us
-Intervalle 48 : 16620 ticks rtimer = 507202 us
-Intervalle 49 : 16619 ticks rtimer = 507171 us
-BILAN : bloc de calcul 56307 us en moyenne (445 blocs), intervalle moyenne 500339 us, min 450836 us, max 508331 us, ecart max-min 57495 us
-Fin du test
-[INFO: Main      ] Starting Contiki-NG-develop/v5.2-225-ga30468737
-[INFO: Main      ] - Routing: nullrouting
-[INFO: Main      ] - Net: nullnet
-[INFO: Main      ] - MAC: CSMA
-[INFO: Main      ] - 802.15.4 PANID: 0xabcd
-[INFO: Main      ] - 802.15.4 Default channel: 26
-[INFO: Main      ] Node ID: 40041
-[INFO: Main      ] Link-layer address: 0012.4b00.18e6.9c69
-[INFO: Zoul      ] Zolertia Firefly platform
-CONFIG : LED toutes les 500 ms, 50 mesures, bloc de calcul de 100000 tours
-Intervalles mesures (attendu : 500000 us)
 Intervalle 1 : 16620 ticks rtimer = 507202 us
 Intervalle 2 : 16619 ticks rtimer = 507171 us
 Intervalle 3 : 16620 ticks rtimer = 507202 us
