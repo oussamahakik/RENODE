@@ -1,0 +1,17 @@
+
+$mips?=32
+
+mach create "noeud"
+
+$id=`next_value 1`
+
+$bin=$ORIGIN/build/i500000/zoul/firefly/etimer_charge.zoul
+
+i $ORIGIN/../../../renode/cc2538-node.resc
+i $ORIGIN/../../../renode/cc2538-corrections.resc
+
+
+# Enregistrer la sortie de l'UART dans un fichier
+#sysbus.uart0 CreateFileBackend $ORIGIN/results/etimer_charge_renode_realise_i500000.log true
+
+start

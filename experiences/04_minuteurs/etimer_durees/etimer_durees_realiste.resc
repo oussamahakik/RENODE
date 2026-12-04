@@ -1,0 +1,29 @@
+# Test etimer avec plusieurs durees, dans Renode CORRIGE : meme scenario que
+# etimer_durees.resc, avec les deux corrections de renode/cc2538-corrections.resc
+# (generateur de nombres aleatoires + vitesse du SysTick).
+#
+# Ce qui doit changer par rapport a Renode d'origine : les durees courtes
+# (1 tic, 10 ms, 100 ms) doivent donner 7812 us et 93750 us, comme la vraie carte.
+#
+# Compiler d'abord :  gmake   (dans ce dossier)
+# Lancer :            renode etimer_durees_realiste.resc
+# Avant de relancer, supprimer results/etimer_durees_renode_realiste.log
+# (Renode n'ecrase pas un fichier existant : il en cree un nouveau suffixe .1, .2...)
+# Le test dure un peu plus d'une minute.
+
+# Vitesse du CPU emule (meme valeur que etimer_durees.resc)
+$mips=32
+
+mach create "noeud"
+
+$id=`next_value 1`
+
+$bin=$ORIGIN/build/zoul/firefly/etimer_durees.zoul
+
+i $ORIGIN/../../../renode/cc2538-node.resc
+i $ORIGIN/../../../renode/cc2538-corrections.resc
+
+# Enregistrer la sortie de l'UART dans un fichier
+sysbus.uart0 CreateFileBackend $ORIGIN/results/etimer_durees_renode_realiste.log true
+
+start

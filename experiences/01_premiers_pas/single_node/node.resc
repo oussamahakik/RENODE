@@ -1,0 +1,7 @@
+# Un seul nœud CC2538.  Lancer :  renode node.resc
+$name?="node1"
+mach create $name
+$bin?=$ORIGIN/build/cc2538dk/node.cc2538dk
+include $ORIGIN/../../../renode/cc2538-node.resc
+
+start

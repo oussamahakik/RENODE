@@ -1,0 +1,61 @@
+[INFO: Main      ] Starting Contiki-NG-develop/v5.2-225-ga30468737
+[INFO: Main      ] - Routing: nullrouting
+[INFO: Main      ] - Net: nullnet
+[INFO: Main      ] - MAC: CSMA
+[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+[INFO: Main      ] - 802.15.4 Default channel: 26
+[INFO: Main      ] Node ID: 1
+[INFO: Main      ] Link-layer address: 0000.0000.0000.0001
+[INFO: Zoul      ] Zolertia Firefly platform
+=== MODE : BROADCAST, 50 pings ===
+PONG 1 recu, RTT = 20 ticks = 610 us
+PONG 2 recu, RTT = 14 ticks = 427 us
+PONG 3 recu, RTT = 11 ticks = 335 us
+PONG 4 recu, RTT = 14 ticks = 427 us
+PONG 5 recu, RTT = 14 ticks = 427 us
+PONG 6 recu, RTT = 12 ticks = 366 us
+PONG 7 recu, RTT = 12 ticks = 366 us
+PONG 8 recu, RTT = 13 ticks = 396 us
+PONG 9 recu, RTT = 12 ticks = 366 us
+PONG 10 recu, RTT = 13 ticks = 396 us
+PONG 11 recu, RTT = 13 ticks = 396 us
+PONG 12 recu, RTT = 14 ticks = 427 us
+PONG 13 recu, RTT = 14 ticks = 427 us
+PONG 14 recu, RTT = 14 ticks = 427 us
+PONG 15 recu, RTT = 11 ticks = 335 us
+PONG 16 recu, RTT = 14 ticks = 427 us
+PONG 17 recu, RTT = 14 ticks = 427 us
+PONG 18 recu, RTT = 11 ticks = 335 us
+PONG 19 recu, RTT = 12 ticks = 366 us
+PONG 20 recu, RTT = 14 ticks = 427 us
+PONG 21 recu, RTT = 11 ticks = 335 us
+PONG 22 recu, RTT = 12 ticks = 366 us
+PONG 23 recu, RTT = 12 ticks = 366 us
+PONG 24 recu, RTT = 14 ticks = 427 us
+PONG 25 recu, RTT = 13 ticks = 396 us
+PONG 26 recu, RTT = 10 ticks = 305 us
+PONG 27 recu, RTT = 10 ticks = 305 us
+PONG 28 recu, RTT = 11 ticks = 335 us
+PONG 29 recu, RTT = 11 ticks = 335 us
+PONG 30 recu, RTT = 13 ticks = 396 us
+PONG 31 recu, RTT = 13 ticks = 396 us
+PONG 32 recu, RTT = 13 ticks = 396 us
+PONG 33 recu, RTT = 13 ticks = 396 us
+PONG 34 recu, RTT = 12 ticks = 366 us
+PONG 35 recu, RTT = 13 ticks = 396 us
+PONG 36 recu, RTT = 13 ticks = 396 us
+PONG 37 recu, RTT = 13 ticks = 396 us
+PONG 38 recu, RTT = 13 ticks = 396 us
+PONG 39 recu, RTT = 13 ticks = 396 us
+PONG 40 recu, RTT = 13 ticks = 396 us
+PONG 41 recu, RTT = 11 ticks = 335 us
+PONG 42 recu, RTT = 12 ticks = 366 us
+PONG 43 recu, RTT = 12 ticks = 366 us
+PONG 44 recu, RTT = 11 ticks = 335 us
+PONG 45 recu, RTT = 13 ticks = 396 us
+PONG 46 recu, RTT = 13 ticks = 396 us
+PONG 47 recu, RTT = 13 ticks = 396 us
+PONG 48 recu, RTT = 13 ticks = 396 us
+PONG 49 recu, RTT = 13 ticks = 396 us
+PONG 50 recu, RTT = 14 ticks = 427 us
+=== BILAN : 50 envoyes, 50 recus, 0 perdus ===

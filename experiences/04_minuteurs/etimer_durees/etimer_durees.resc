@@ -1,0 +1,23 @@
+# Test etimer avec plusieurs durees, dans Renode d'origine.
+#
+# Compiler d'abord :  gmake   (dans ce dossier)
+# Lancer :            renode etimer_durees.resc
+# Avant de relancer, supprimer etimer_durees_renode.log
+# (Renode n'ecrase pas un fichier existant : il en cree un nouveau suffixe .1, .2...)
+# Le test dure un peu plus d'une minute.
+
+# Vitesse du CPU emule (meme valeur que led_etimer.resc)
+$mips=32
+
+mach create "noeud"
+
+$id=`next_value 1`
+
+$bin=$ORIGIN/build/zoul/firefly/etimer_durees.zoul
+
+i $ORIGIN/../../../renode/cc2538-node.resc
+
+# Enregistrer la sortie de l'UART dans un fichier
+sysbus.uart0 CreateFileBackend $ORIGIN/results/etimer_durees_renode.log true
+
+start

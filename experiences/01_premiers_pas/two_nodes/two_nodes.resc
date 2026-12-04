@@ -1,0 +1,26 @@
+# Deux nœuds : un émetteur et un récepteur.  Lancer :  renode two_nodes.resc
+
+# Le "canal radio" partagé par les nœuds
+emulation CreateIEEE802_15_4Medium "wireless"
+wireless SetRangeWirelessFunction 11
+
+# nœud 1 : émetteur
+mach create "emetteur"
+$id=`next_value 1`
+$bin=$ORIGIN/build/cc2538dk/sender.cc2538dk
+include $ORIGIN/../../../renode/cc2538-node.resc
+connector Connect radio wireless
+wireless SetPosition radio 0 0 0
+
+# nœud 2 : récepteur
+mach create "recepteur"
+$id=`next_value 1`
+$bin=$ORIGIN/build/cc2538dk/receiver.cc2538dk
+include $ORIGIN/../../../renode/cc2538-node.resc
+connector Connect radio wireless
+wireless SetPosition radio 10 0 0
+
+# Décommenter pour voir chaque trame radio dans la console
+#emulation LogIEEE802_15_4Traffic
+
+start

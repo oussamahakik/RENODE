@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparaison du débit</title>
+<style>
+  :root { --fond:#fff; --texte:#1d1d1f; --doux:#6e6e73; --grille:#e5e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fond:#1c1c1e; --texte:#f2f2f7; --doux:#a1a1a6; --grille:#3a3a3c; }
+  }
+  body { background:var(--fond); color:var(--texte); font-family:-apple-system,
+         Segoe UI, Roboto, sans-serif; max-width:820px; margin:24px auto; padding:0 16px; }
+  svg { width:100%; height:auto; margin:18px 0; }
+  svg text { fill:var(--texte); font-size:13px; }
+  svg .titre { font-size:15px; font-weight:600; }
+  svg .axe { fill:var(--doux); font-size:12px; }
+  svg .grille { stroke:var(--grille); stroke-width:1; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { padding:6px 8px; border-bottom:1px solid var(--grille); text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  th { color:var(--doux); font-weight:500; }
+</style></head><body>
+<h1>Test de débit</h1>
+<table>
+<tr><th>Configuration</th><th>Reçues</th><th>Perdues</th><th>Octets/trame</th>
+<th>Durée</th><th>Trames/s</th><th>Écart moyen</th><th>kbit/s</th></tr>
+<tr><td>recepteur_reel_unicast</td><td>1000</td><td>0</td><td>100</td><td>29.66 s</td><td>33.6</td><td>29.76 ms</td><td>26.9</td></tr><tr><td>renode_unicast</td><td>1000</td><td>0</td><td>100</td><td>0.30 s</td><td>3334.5</td><td>0.30 ms</td><td>2667.6</td></tr>
+</table>
+<svg viewBox="0 0 760 136" role="img" aria-label="Trames reçues par seconde (moyenne)">
+<text x="0" y="20" class="titre">Trames reçues par seconde (moyenne)</text>
+<text x="180" y="62.0" text-anchor="end">recepteur_reel_unicast</text>
+<rect x="190" y="40" width="4.6" height="34" rx="4" fill="#2A78D6"><title>recepteur_reel_unicast : 33.6 trames/s</title></rect>
+<text x="202.6" y="62.0">33.6 trames/s</text>
+<text x="180" y="110.0" text-anchor="end">renode_unicast</text>
+<rect x="190" y="88" width="460.0" height="34" rx="4" fill="#EB6834"><title>renode_unicast : 3334.5 trames/s</title></rect>
+<text x="658.0" y="110.0">3334.5 trames/s</text>
+</svg>
+<svg viewBox="0 0 760 136" role="img" aria-label="Débit utile">
+<text x="0" y="20" class="titre">Débit utile</text>
+<text x="180" y="62.0" text-anchor="end">recepteur_reel_unicast</text>
+<rect x="190" y="40" width="4.6" height="34" rx="4" fill="#2A78D6"><title>recepteur_reel_unicast : 26.9 kbit/s</title></rect>
+<text x="202.6" y="62.0">26.9 kbit/s</text>
+<text x="180" y="110.0" text-anchor="end">renode_unicast</text>
+<rect x="190" y="88" width="460.0" height="34" rx="4" fill="#EB6834"><title>renode_unicast : 2667.6 kbit/s</title></rect>
+<text x="658.0" y="110.0">2667.6 kbit/s</text>
+</svg>
+<svg viewBox="0 0 760 320" role="img" aria-label="Trames recues par seconde">
+<text x="0" y="20" class="titre">Trames reçues chaque seconde</text>
+<line x1="60" x2="740" y1="270.0" y2="270.0" class="grille"/>
+<text x="52" y="274.0" text-anchor="end" class="axe">0</text>
+<line x1="60" x2="740" y1="215.0" y2="215.0" class="grille"/>
+<text x="52" y="219.0" text-anchor="end" class="axe">275</text>
+<line x1="60" x2="740" y1="160.0" y2="160.0" class="grille"/>
+<text x="52" y="164.0" text-anchor="end" class="axe">550</text>
+<line x1="60" x2="740" y1="105.0" y2="105.0" class="grille"/>
+<text x="52" y="109.0" text-anchor="end" class="axe">825</text>
+<line x1="60" x2="740" y1="50.0" y2="50.0" class="grille"/>
+<text x="52" y="54.0" text-anchor="end" class="axe">1100</text>
+<text x="400.0" y="310" text-anchor="middle" class="axe">seconde</text>
+<rect x="60" y="30" width="12" height="12" rx="2" fill="#2A78D6"/>
+<text x="78" y="41">recepteur_reel_unicast</text>
+<rect x="266" y="30" width="12" height="12" rx="2" fill="#EB6834"/>
+<text x="284" y="41">renode_unicast</text>
+<polyline points="60.0,263.0 83.4,263.0 106.9,262.4 130.3,261.4 153.8,263.4 177.2,263.6 200.7,262.4 224.1,264.6 247.6,263.0 271.0,264.4 294.5,263.2 317.9,263.4 341.4,263.0 364.8,264.8 388.3,263.6 411.7,262.4 435.2,261.8 458.6,263.6 482.1,262.6 505.5,263.6 529.0,263.2 552.4,263.2 575.9,264.6 599.3,263.2 622.8,263.2 646.2,263.2 669.7,263.2 693.1,264.2 716.6,263.4 740.0,265.4" fill="none" stroke="#2A78D6" stroke-width="2"/>
+<circle cx="60.0" cy="263.0" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 1 : 35 trames</title></circle>
+<circle cx="83.4" cy="263.0" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 2 : 35 trames</title></circle>
+<circle cx="106.9" cy="262.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 3 : 38 trames</title></circle>
+<circle cx="130.3" cy="261.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 4 : 43 trames</title></circle>
+<circle cx="153.8" cy="263.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 5 : 33 trames</title></circle>
+<circle cx="177.2" cy="263.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 6 : 32 trames</title></circle>
+<circle cx="200.7" cy="262.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 7 : 38 trames</title></circle>
+<circle cx="224.1" cy="264.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 8 : 27 trames</title></circle>
+<circle cx="247.6" cy="263.0" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 9 : 35 trames</title></circle>
+<circle cx="271.0" cy="264.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 10 : 28 trames</title></circle>
+<circle cx="294.5" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 11 : 34 trames</title></circle>
+<circle cx="317.9" cy="263.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 12 : 33 trames</title></circle>
+<circle cx="341.4" cy="263.0" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 13 : 35 trames</title></circle>
+<circle cx="364.8" cy="264.8" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 14 : 26 trames</title></circle>
+<circle cx="388.3" cy="263.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 15 : 32 trames</title></circle>
+<circle cx="411.7" cy="262.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 16 : 38 trames</title></circle>
+<circle cx="435.2" cy="261.8" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 17 : 41 trames</title></circle>
+<circle cx="458.6" cy="263.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 18 : 32 trames</title></circle>
+<circle cx="482.1" cy="262.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 19 : 37 trames</title></circle>
+<circle cx="505.5" cy="263.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 20 : 32 trames</title></circle>
+<circle cx="529.0" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 21 : 34 trames</title></circle>
+<circle cx="552.4" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 22 : 34 trames</title></circle>
+<circle cx="575.9" cy="264.6" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 23 : 27 trames</title></circle>
+<circle cx="599.3" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 24 : 34 trames</title></circle>
+<circle cx="622.8" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 25 : 34 trames</title></circle>
+<circle cx="646.2" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 26 : 34 trames</title></circle>
+<circle cx="669.7" cy="263.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 27 : 34 trames</title></circle>
+<circle cx="693.1" cy="264.2" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 28 : 29 trames</title></circle>
+<circle cx="716.6" cy="263.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 29 : 33 trames</title></circle>
+<circle cx="740.0" cy="265.4" r="3.5" fill="#2A78D6"><title>recepteur_reel_unicast — seconde 30 : 23 trames</title></circle>
+<polyline points="60.0,70.0" fill="none" stroke="#EB6834" stroke-width="2"/>
+<circle cx="60.0" cy="70.0" r="3.5" fill="#EB6834"><title>renode_unicast — seconde 1 : 1000 trames</title></circle>
+</svg>
+</body></html>

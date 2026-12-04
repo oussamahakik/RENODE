@@ -1,0 +1,25 @@
+# Test LED + etimer dans Renode CORRIGE : meme scenario que led_etimer.resc,
+# avec les deux corrections de renode/cc2538-corrections.resc
+# (generateur de nombres aleatoires + vitesse du SysTick).
+#
+# Compiler d'abord :  gmake   (dans ce dossier)
+# Lancer :            renode led_etimer_realiste.resc
+# Avant de relancer, supprimer led_etimer_renode_realiste.log
+# (Renode n'ecrase pas un fichier existant : il en cree un nouveau suffixe .1, .2...)
+
+# Vitesse du CPU emule (meme valeur que led_etimer.resc)
+$mips=100
+
+mach create "noeud"
+
+$id=`next_value 1`
+
+$bin=$ORIGIN/build/zoul/firefly/led_etimer.zoul
+
+i $ORIGIN/../../../renode/cc2538-node.resc
+i $ORIGIN/../../../renode/cc2538-corrections.resc
+
+# Enregistrer la sortie de l'UART dans un fichier
+sysbus.uart0 CreateFileBackend $ORIGIN/results/led_etimer_renode_realiste.log true
+
+start

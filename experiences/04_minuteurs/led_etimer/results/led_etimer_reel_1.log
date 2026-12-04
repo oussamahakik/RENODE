@@ -1,0 +1,62 @@
+[INFO: Main      ] Starting Contiki-NG-develop/v5.2-225-ga30468737
+[INFO: Main      ] - Routing: nullrouting
+[INFO: Main      ] - Net: nullnet
+[INFO: Main      ] - MAC: CSMA
+[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+[INFO: Main      ] - 802.15.4 Default channel: 26
+[INFO: Main      ] Node ID: 40041
+[INFO: Main      ] Link-layer address: 0012.4b00.18e6.9c69
+[INFO: Zoul      ] Zolertia Firefly platform
+CONFIG : LED toutes les 500 ms, 50 mesures
+Intervalles mesures (attendu : 64 tics systeme, 16384 ticks rtimer = 500000 us)
+Intervalle 1 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 2 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 3 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 4 : 64 tics systeme, 16383 ticks rtimer = 499969 us difference 31 us
+Intervalle 5 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 6 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 7 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 8 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 9 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 10 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 11 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 12 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 13 : 64 tics systeme, 16383 ticks rtimer = 499969 us difference 31 us
+Intervalle 14 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 15 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 16 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 17 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 18 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 19 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 20 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 21 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 22 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 23 : 64 tics systeme, 16383 ticks rtimer = 499969 us difference 31 us
+Intervalle 24 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 25 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 26 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 27 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 28 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 29 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 30 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 31 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 32 : 64 tics systeme, 16383 ticks rtimer = 499969 us difference 31 us
+Intervalle 33 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 34 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 35 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 36 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 37 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 38 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 39 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 40 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 41 : 64 tics systeme, 16383 ticks rtimer = 499969 us     difference 31 us
+Intervalle 42 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 43 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 44 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 45 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 46 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 47 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 48 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+Intervalle 49 : 64 tics systeme, 16384 ticks rtimer = 500000 us
+BILAN : moyenne 499996 us, min 499969 us, max 500000 us, total 24499 ms (attendu 24500 ms), total systeme 3136 tics (attendu 3136)
+Fin du test

@@ -1,3 +1,16 @@
+# Fichiers produits par la compilation Contiki-NG (regenerables avec gmake)
 build/
 *.o
 *.d
+
+# Fichiers systeme et Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Copies automatiques de Renode quand un log existe deja (xxx.log.1, xxx.log.2...)
+*.log.[0-9]*
+
+# Rapport : garde uniquement sur la machine locale
+rapport/
+docs/

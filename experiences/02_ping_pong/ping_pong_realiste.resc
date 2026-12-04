@@ -1,0 +1,83 @@
+# Ping-pong "réaliste" : même expérience que ping_pong.resc, avec des réglages
+# pour se rapprocher de la vraie carte :
+#   1. un processeur à la vitesse de la vraie CC2538
+#   2. (option) des trames radio perdues de temps en temps, comme sur une vraie radio
+#   3. un hasard reproductible (mêmes pertes à chaque lancement)
+#   4. un générateur de nombres aléatoires pour la puce (absent de Renode),
+#      sans lequel CSMA n'attend jamais avant d'émettre
+#   5. l'horloge système (SysTick) à la bonne fréquence
+# Les réglages 4 et 5 sont dans renode/cc2538-corrections.resc.
+#
+# Lancer :  renode ping_pong_realiste.resc
+# Avant de relancer, supprimer ping_renode_realiste.log et pong_renode_realiste.log
+# (Renode n'écrase pas un fichier existant : il en crée un nouveau suffixé .1, .2...)
+
+# ---------------------------------------------------------------------------
+# 1. Vitesse du processeur
+# La vraie CC2538 tourne à 32 MHz (Cortex-M3, environ 1 instruction par cycle),
+# soit environ 32 millions d'instructions par seconde.
+# (Valeur par défaut de Renode pour la CC2538 : 24.)
+# ---------------------------------------------------------------------------
+$mips=32
+
+# ---------------------------------------------------------------------------
+# 3. Hasard reproductible
+# Avec une graine fixe, on obtient exactement les mêmes tirages à chaque
+# lancement : on peut comparer des essais. Changer le nombre pour un autre tirage.
+# ---------------------------------------------------------------------------
+emulation SetSeed 42
+
+# ---------------------------------------------------------------------------
+# 2. Canal radio
+# Par défaut : portée 11, aucune perte (les nœuds sont à 10 l'un de l'autre).
+#
+# Option avec pertes : commenter la ligne SetRangeWirelessFunction et
+# décommenter SetRangeLossWirelessFunction.
+#   wireless SetRangeLossWirelessFunction <portee> <txRatio> <rxRatio>
+#   - txRatio : probabilité qu'une émission parte (1 = toujours ;
+#     attention, s'il est omis il vaut 0 et plus rien ne passe)
+#   - réception réussie avec la probabilité : 1 - (distance / portee) * (1 - rxRatio)
+#   Ici : 1 - (10/50) * 0.5 = 0.90  => environ 10 % des trames perdues
+#   Pour changer le taux : rxRatio 0.75 -> 5 %  |  0.5 -> 10 %  |  0.0 -> 20 %
+# Une trame perdue oblige CSMA (dans le firmware) à attendre puis réémettre,
+# ce qui allonge et fait varier le RTT.
+# ---------------------------------------------------------------------------
+emulation CreateIEEE802_15_4Medium "wireless"
+wireless SetRangeWirelessFunction 11
+#wireless SetRangeLossWirelessFunction 50 1 0.5
+
+# ---------------------------------------------------------------------------
+# Firmwares : dans chaque nœud ci-dessous, la ligne $bin choisit la version
+# normale ; la ligne en commentaire juste après donne la version avec les logs
+# CSMA (envois, ACK, réémissions ; ajoute environ 1 ms au RTT), compilée avec :
+#   gmake TARGET=zoul BOARD=firefly CSMA_LOGS=1 BUILD_DIR=build/csma
+# Pour l'utiliser : commenter la première ligne, décommenter la seconde.
+# ---------------------------------------------------------------------------
+
+# nœud 1 : ping (envoie les pings et mesure le RTT)
+mach create "ping"
+$id=`next_value 1`
+$bin=$ORIGIN/build/zoul/firefly/ping.zoul
+#$bin=$ORIGIN/binaries/ping_csma.zoul
+i $ORIGIN/../../renode/cc2538-node.resc
+i $ORIGIN/../../renode/cc2538-corrections.resc
+connector Connect radio wireless
+wireless SetPosition radio 0 0 0
+# Sortie de ping enregistrée dans un fichier (pour compareRtt.py)
+#sysbus.uart0 CreateFileBackend $ORIGIN/results/ping_renode_realiste.log true
+
+# nœud 2 : pong (répond à chaque ping)
+mach create "pong"
+$id=`next_value 1`
+$bin=$ORIGIN/build/zoul/firefly/pong.zoul
+#$bin=$ORIGIN/binaries/pong_csma.zoul
+i $ORIGIN/../../renode/cc2538-node.resc
+i $ORIGIN/../../renode/cc2538-corrections.resc
+connector Connect radio wireless
+wireless SetPosition radio 10 0 0
+#sysbus.uart0 CreateFileBackend $ORIGIN/results/pong_renode_realiste.log true
+
+# Décommenter pour voir chaque trame radio dans la console
+emulation LogIEEE802_15_4Traffic
+
+start

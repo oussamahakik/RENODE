@@ -1,0 +1,31 @@
+# Test du minuteur etimer dans Renode CORRIGE (voir t_etimer.c et mesure.h).
+#
+# Compiler d'abord :  gmake   (dans ce dossier)
+# Lancer :            renode t_etimer.resc
+# Avant de relancer, supprimer results/t_etimer_renode.log
+# (Renode n'ecrase pas un fichier existant : il en cree un nouveau suffixe .1, .2...)
+#
+# Variantes :
+#  - avec charge : compiler avec  gmake CHARGE=1 BUILD_DIR=build/charge
+#    puis remplacer "build/" par "build/charge/" dans la ligne $bin
+#    et changer le nom du log (par ex. t_etimer_renode_charge.log)
+#  - Renode d'origine : mettre un # devant la ligne cc2538-corrections.resc
+#
+# Le test dure environ 2 min 10 s.
+
+# Vitesse du CPU emule : 11 est la valeur trouvee avec le test etimer_charge
+$mips=11
+
+mach create "noeud"
+
+$id=`next_value 1`
+
+$bin=$ORIGIN/build/zoul/firefly/t_etimer.zoul
+
+i $ORIGIN/../../../renode/cc2538-node.resc
+i $ORIGIN/../../../renode/cc2538-corrections.resc
+
+# Enregistrer la sortie de l'UART dans un fichier
+sysbus.uart0 CreateFileBackend $ORIGIN/results/t_etimer_renode.log true
+
+start

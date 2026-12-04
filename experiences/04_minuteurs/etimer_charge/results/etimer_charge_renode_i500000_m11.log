@@ -1,0 +1,62 @@
+[INFO: Main      ] Starting Contiki-NG-develop/v5.2-225-ga30468737
+[INFO: Main      ] - Routing: nullrouting
+[INFO: Main      ] - Net: nullnet
+[INFO: Main      ] - MAC: CSMA
+[INFO: Main      ] - 802.15.4 PANID: 0xabcd
+[INFO: Main      ] - 802.15.4 Default channel: 26
+[INFO: Main      ] Node ID: 1
+[INFO: Main      ] Link-layer address: 0000.0000.0000.0001
+[INFO: Zoul      ] Zolertia Firefly platform
+CONFIG : LED toutes les 500 ms, 50 mesures, bloc de calcul de 500000 tours
+Intervalles mesures (attendu : 500000 us)
+Intervalle 1 : 17878 ticks rtimer = 545593 us
+Intervalle 2 : 17875 ticks rtimer = 545501 us
+Intervalle 3 : 8942 ticks rtimer = 272888 us
+Intervalle 4 : 17875 ticks rtimer = 545501 us
+Intervalle 5 : 17878 ticks rtimer = 545593 us
+Intervalle 6 : 17879 ticks rtimer = 545623 us
+Intervalle 7 : 17874 ticks rtimer = 545471 us
+Intervalle 8 : 17879 ticks rtimer = 545623 us
+Intervalle 9 : 8939 ticks rtimer = 272796 us
+Intervalle 10 : 17878 ticks rtimer = 545593 us
+Intervalle 11 : 17875 ticks rtimer = 545501 us
+Intervalle 12 : 17878 ticks rtimer = 545593 us
+Intervalle 13 : 17878 ticks rtimer = 545593 us
+Intervalle 14 : 17875 ticks rtimer = 545501 us
+Intervalle 15 : 8939 ticks rtimer = 272796 us
+Intervalle 16 : 17879 ticks rtimer = 545623 us
+Intervalle 17 : 17878 ticks rtimer = 545593 us
+Intervalle 18 : 17875 ticks rtimer = 545501 us
+Intervalle 19 : 17911 ticks rtimer = 546600 us
+Intervalle 20 : 17875 ticks rtimer = 545501 us
+Intervalle 21 : 8939 ticks rtimer = 272796 us
+Intervalle 22 : 17878 ticks rtimer = 545593 us
+Intervalle 23 : 17878 ticks rtimer = 545593 us
+Intervalle 24 : 17879 ticks rtimer = 545623 us
+Intervalle 25 : 17875 ticks rtimer = 545501 us
+Intervalle 26 : 17878 ticks rtimer = 545593 us
+Intervalle 27 : 8939 ticks rtimer = 272796 us
+Intervalle 28 : 17878 ticks rtimer = 545593 us
+Intervalle 29 : 17875 ticks rtimer = 545501 us
+Intervalle 30 : 17878 ticks rtimer = 545593 us
+Intervalle 31 : 17878 ticks rtimer = 545593 us
+Intervalle 32 : 17875 ticks rtimer = 545501 us
+Intervalle 33 : 8940 ticks rtimer = 272827 us
+Intervalle 34 : 17878 ticks rtimer = 545593 us
+Intervalle 35 : 17878 ticks rtimer = 545593 us
+Intervalle 36 : 17875 ticks rtimer = 545501 us
+Intervalle 37 : 17878 ticks rtimer = 545593 us
+Intervalle 38 : 17878 ticks rtimer = 545593 us
+Intervalle 39 : 8969 ticks rtimer = 273712 us
+Intervalle 40 : 17878 ticks rtimer = 545593 us
+Intervalle 41 : 17878 ticks rtimer = 545593 us
+Intervalle 42 : 17875 ticks rtimer = 545501 us
+Intervalle 43 : 17879 ticks rtimer = 545623 us
+Intervalle 44 : 17878 ticks rtimer = 545593 us
+Intervalle 45 : 8939 ticks rtimer = 272796 us
+Intervalle 46 : 17875 ticks rtimer = 545501 us
+Intervalle 47 : 17878 ticks rtimer = 545593 us
+Intervalle 48 : 17878 ticks rtimer = 545593 us
+Intervalle 49 : 17878 ticks rtimer = 545593 us
+BILAN : bloc de calcul 272741 us en moyenne (93 blocs), intervalle moyenne 501074 us, min 272796 us, max 546600 us, ecart max-min 273803 us
+Fin du test
